@@ -1,3 +1,18 @@
+<a name="overview"></a>
+<img src=".github/project-guide.svg" width="100%" alt="Chef · Development workspace · Remix · React · Convex">
+
+<p align="center"><a href="https://github.com/convex/chef"><strong>Upstream ↗</strong></a> &nbsp; ✦ &nbsp; <a href="CONTRIBUTING.md"><strong>Contributing</strong></a> &nbsp; ✦ &nbsp; <a href="LICENSE"><strong>License</strong></a></p>
+
+**Chef** · Chef connects a chat workspace with Convex. Its homepage coordinates authentication, initial chat state and the editor experience.
+
+| Explore | What to look for |
+| :--- | :--- |
+| [`Homepage.client.tsx`](app/components/Homepage.client.tsx) | Trace the homepage providers. |
+| [`DEVELOPMENT.md`](DEVELOPMENT.md) | Read the development guide. |
+| [`README.md`](convex/README.md) | Explore the backend workspace. |
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://chef.convex.dev/github-header-dark.svg">
